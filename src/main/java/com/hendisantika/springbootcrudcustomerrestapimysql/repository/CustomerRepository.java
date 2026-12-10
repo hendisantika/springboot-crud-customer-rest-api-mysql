@@ -1,7 +1,7 @@
 package com.hendisantika.springbootcrudcustomerrestapimysql.repository;
 
 import com.hendisantika.springbootcrudcustomerrestapimysql.entity.Customer;
-import org.springframework.data.repository.PagingAndSortingRepository;
+import org.springframework.data.jpa.repository.JpaRepository;
 
 /**
  * Created by IntelliJ IDEA.
@@ -12,5 +12,5 @@ import org.springframework.data.repository.PagingAndSortingRepository;
  * Date: 17/04/20
  * Time: 13.48
  */
-public interface CustomerRepository extends PagingAndSortingRepository<Customer, Long> {
+public interface CustomerRepository extends JpaRepository<Customer, Long> {
 }
